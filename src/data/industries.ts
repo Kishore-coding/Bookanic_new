@@ -92,7 +92,7 @@ export const industries: Industry[] = [
     id: "real-estate",
     name: "Real estate",
     who: "Property and real estate agencies, including in the UK.",
-    start: "Finance Oversight",
+    start: "Cloud Accounting or Finance Oversight",
     grow: "Dedicated Accountants"
   },
   {

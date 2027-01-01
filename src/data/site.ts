@@ -1,3 +1,5 @@
+import { hasTestimonials } from "@/data/testimonials";
+
 export const site = {
   name: "Bookanic",
   tagline: "Where Numbers Meet Strategy",
@@ -57,6 +59,12 @@ export const pages = {
     description:
       "Hire accountants tested on real accounting work, with a 60-day replacement guarantee. You pay only when your candidate joins.",
   },
+  testimonials: {
+    path: "/testimonials/",
+    label: "Testimonials",
+    title: "Client testimonials – Bookanic",
+    description: "What clients say about working with Bookanic, an end-to-end accounting solutions company.",
+  },
   contact: {
     path: "/contact/",
     label: "Contact",
@@ -68,7 +76,15 @@ export const pages = {
 
 export type PageKey = keyof typeof pages;
 
-export const mainNav: PageKey[] = ["home", "about", "services", "industries", "software", "hiring"];
+export const mainNav: PageKey[] = [
+  "home",
+  "about",
+  "services",
+  "industries",
+  "software",
+  "hiring",
+  ...(hasTestimonials ? (["testimonials"] as const) : []),
+];
 
 /** Link to the contact page with an option already chosen in the form. */
 export const contactHref = (need?: string) =>

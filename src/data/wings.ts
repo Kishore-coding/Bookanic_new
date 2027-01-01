@@ -25,7 +25,7 @@ export const wings: Wing[] = [
       need: "I need my accounting handled",
       tagline: "Your books closed and your returns filed on time, in India and abroad.",
       text: "Bookkeeping, reconciliations, receivables, payables, payroll, compliance and monthly reports, handled in the cloud in the software you already use.",
-      ideal: "Indian SMEs and startups, businesses abroad, and overseas accounting firms that outsource.",
+      ideal: "College students, fresh graduates, working accountants, career switchers and company finance teams.",
     },
   },
   {
@@ -57,12 +57,12 @@ export const wings: Wing[] = [
   {
     name: "Hire an Accountant",
     href: "/hiring-partner/",
-    card: "Accountants, screened by accountants. The right accountant, tested and ready.",
+    card: "Accountant screened by Bookanic’s Senior Accountant team.",
     orbit: "Hire an Accountant",
     footer: "Hire an Accountant",
     fit: {
       need: "I want to hire my own accountant",
-      tagline: "Accountants, screened by accountants.",
+      tagline: "Accountants, screened by Bookanic’s senior team.",
       text: "Candidates tested on real accounting work, a tested shortlist, interview and joining support, and a 60-day replacement guarantee. You pay when your candidate joins.",
       ideal: "GCCs, CA firms, outsourcing firms and SMEs in India.",
     },

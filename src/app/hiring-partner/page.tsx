@@ -27,7 +27,7 @@ export default function HiringPartnerPage() {
         <p className="eyebrow mt-[22px]">Your hiring partner</p>
         <SplitHeading as="h1" className="" text="Hire accountants who can already do the job." />
         <p className="lede">
-          Accountants, screened by accountants. Hire onto your own payroll, or have a dedicated accountant on ours.
+          Accountants, screened by Bookanic’s senior team. Hire onto your own payroll, or have a dedicated accountant on ours.
           Either way, you get people tested on real accounting work.
         </p>
         <div className="btn-row">

@@ -1,4 +1,5 @@
-import { Fragment, type ReactNode } from "react";
+import Image from "next/image";
+import type { ReactNode } from "react";
 import { PlatformMark } from "@/components/ui/PlatformMark";
 import { platforms } from "@/data/platforms";
 
@@ -21,14 +22,16 @@ export function SoftwareTicker() {
   return (
     <Ticker
       label="Accounting software we work in"
-      items={platforms.map((p) => (
-        <Fragment key={p.name}>
-          <span className="tl">
+      items={platforms.map((p) =>
+        p.wordmark ? (
+          <Image key={p.name} className="max-w-none shrink-0" {...p.wordmark} alt={p.name} loading="eager" />
+        ) : (
+          <span key={p.name} className="tl">
             <PlatformMark platform={p} size="mini" />
             {p.name}
           </span>
-        </Fragment>
-      ))}
+        ),
+      )}
     />
   );
 }

@@ -223,7 +223,7 @@ export default function ServicesPage() {
           </div>
           <div className="reveal">
             <p className="eyebrow">Wing 04 · Hire an Accountant</p>
-            <SplitHeading text="Accountants, screened by accountants." />
+            <SplitHeading text="Accountants, screened by Bookanic’s senior team." />
             <p className="lede">
               Accounting and finance roles only, tested on real work, with a {guaranteeDays}-day replacement guarantee.
               You pay only when your candidate joins.
@@ -286,8 +286,8 @@ export default function ServicesPage() {
             ))}
           </div>
           <p className="small mt-[22px]">
-            <strong className="text-navy">For:</strong> commerce graduates, working accountants, career switchers,
-            company finance teams and colleges.
+            <strong className="text-navy">For:</strong> college students, fresh graduates, working accountants,
+            career switchers and company finance teams.
           </p>
         </div>
       </section>

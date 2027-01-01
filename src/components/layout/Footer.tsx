@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Icon } from "@/components/ui/Icon";
 import { contact, pages, site } from "@/data/site";
 import { wings } from "@/data/wings";
 
@@ -51,11 +52,15 @@ export function Footer() {
             <li>
               <a href={contact.phone.href}>{contact.phone.label}</a>
             </li>
-            <li>
-              <a href={contact.email.href}>{contact.email.label}</a>
-            </li>
-            <li>
-              <a href={contact.instagram.href}>Instagram: {contact.instagram.label}</a>
+            <li className="mt-1 flex items-center gap-5">
+              <a href={contact.email.href} title={contact.email.label}>
+                <Icon name="mail" className="size-8 text-gold transition-colors hover:text-white" />
+                <span className="sr-only">Email: {contact.email.label}</span>
+              </a>
+              <a href={contact.instagram.href} title={`Instagram: ${contact.instagram.label}`}>
+                <Icon name="instagram" className="size-8 text-gold transition-colors hover:text-white" />
+                <span className="sr-only">Instagram: {contact.instagram.label}</span>
+              </a>
             </li>
           </ul>
         </div>

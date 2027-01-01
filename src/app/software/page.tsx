@@ -6,7 +6,7 @@ import { ButtonLink } from "@/components/ui/ButtonLink";
 import { IconBadge } from "@/components/ui/Icon";
 import { PlatformMark } from "@/components/ui/PlatformMark";
 import { SplitHeading } from "@/components/ui/SplitHeading";
-import { platforms, platformServices } from "@/data/platforms";
+import { platforms } from "@/data/platforms";
 import { academyTracks } from "@/data/services";
 import { softwareSolutions } from "@/data/software";
 import { delay } from "@/lib/css";
@@ -33,7 +33,7 @@ export default function SoftwarePage() {
         }
       >
         <p className="eyebrow mt-[22px]">Software we handle</p>
-        <SplitHeading as="h1" className="" text="Your software, your way." />
+        <SplitHeading as="h1" className="" text="Your software. Our expertise." />
         <p className="lede">
           We work in the platform you already use. And when it’s time to choose, fix or move software, we make the change
           smooth and accurate.
@@ -71,13 +71,6 @@ export default function SoftwarePage() {
                   </div>
                 </div>
                 <p className="mt-0">{p.description}</p>
-                <div className="mt-auto flex flex-wrap gap-1.5">
-                  {platformServices.map((s) => (
-                    <span key={s} className="pill">
-                      {s}
-                    </span>
-                  ))}
-                </div>
               </div>
             ))}
           </div>

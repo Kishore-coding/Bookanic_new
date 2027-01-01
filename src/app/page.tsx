@@ -186,7 +186,7 @@ export default function HomePage() {
             ))}
           </div>
           <div className="promise reveal-zoom">
-            <p>Experience it once, and you’ll wonder how you ever managed without us.</p>
+            <p>Experience it once, and you’ll wish you’d found us sooner.</p>
             <ButtonLink variant="navy" href={contactHref()} arrow>
               Start your experience
             </ButtonLink>
@@ -220,7 +220,7 @@ export default function HomePage() {
         <div className="wrap split">
           <div className="reveal">
             <p className="eyebrow">Software we handle</p>
-            <SplitHeading text="Your software, your way." />
+            <SplitHeading text="Your software. Our expertise." />
             <p className="lede">
               We work in the platform you already use. Choosing, fixing or moving software? Find My Fit, Fix My Setup
               and Software Migration have you covered.
@@ -249,7 +249,7 @@ export default function HomePage() {
           </div>
           <div className="reveal">
             <p className="eyebrow">Hiring partner</p>
-            <SplitHeading text="Accountants, screened by accountants." />
+            <SplitHeading text="Accountants, screened by Bookanic’s senior team." />
             <p className="lede">
               Every candidate is tested by our in-house accounting team on real work. Hire them onto your payroll with a{" "}
               {guaranteeDays}-day replacement guarantee, or have a dedicated accountant on ours.
